@@ -53,4 +53,5 @@ MultiPlay처럼 복잡하지 않고, 처음 잡는 봉사자도 5초 만에 이�
 | 배포 주소 | https://coccult-cmyk.github.io/sungkwang-cue/ |
 | 브랜치 / 폴더 | `main` / `/ (root)` |
 | 배포 파일 | `index.html` (= `church-cue-player/Preview.html`), `README.md` |
-| 커밋 | (배포 후 기록) |
+| 배포 커밋 | `8c9acc5cf5a9d90106c738ddec444033452dcffe` (`8c9acc5`) — index.html 150,713 B · MD5 `942abba49515a74d6e9293cb586966b0` |
+| 라이브 검증 | HTTP 200 · MD5 로컬 일치 · Playwright 실열람 40 PASS / 0 FAIL (2026-12-30) |
